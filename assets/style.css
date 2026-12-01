@@ -224,7 +224,7 @@
   .chip.active{background:var(--teal-deep);color:var(--white);border-color:var(--teal-deep);}
   .chip-ochre{border-color:var(--ochre);color:var(--ochre);}
 
-  /* ---------- BLACK FRIDAY / CYBER MONDAY ---------- */
+  /* ---------- HOLIDAY DEALS ---------- */
   .navlink-deals{color:var(--ochre) !important;font-weight:700;opacity:1 !important;}
   .navlink-holiday{color:var(--teal) !important;font-weight:700;opacity:1 !important;}
   .navlink-featured{color:#8A3B8F !important;font-weight:700;opacity:1 !important;}
